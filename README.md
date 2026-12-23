@@ -1,5 +1,7 @@
 # Tic-Tac-Toe (X O) 🎮
 
+[![Tests](https://github.com/youssefshawat/tic-tac-toe/actions/workflows/tests.yml/badge.svg)](https://github.com/youssefshawat/tic-tac-toe/actions/workflows/tests.yml)
+
 A Python Tic-Tac-Toe game you can play against a friend or against the
 computer, in the terminal or in a **graphical window**. On **hard** difficulty the computer uses the **minimax**
 algorithm and never loses — the best you can do is draw.
